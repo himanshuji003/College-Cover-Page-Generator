@@ -64,13 +64,13 @@
 </div>
 
 <script>
-const SUBJECTS = [
-  {name:"Web Mining Lab", code:"CIE-431P", prof:"Ms. Isha", desig:"(Assistant Professor)"},
-  {name:"Blockchain Technology", code:"CIE-403P", prof:"Mr. Vedprakash Sharma", desig:"(Assistant Professor)"},
-  {name:"Reinforcement Learning and Deep Learning", code:"ML-409P", prof:"Ms. Arti", desig:"(Assistant Professor)"},
-  {name:"Pattern Recognition and Computer Vision", code:"ML-411P", prof:"Mr. Jogendra Kumar", desig:"(Assistant Professor)"},
-  {name:"Machine Learning", code:"CIE-421P", prof:"Mr. Jogendra Kumar", desig:"(Assistant Professor)"},
-];
+// const SUBJECTS = [
+//   {name:"Web Mining Lab", code:"CIE-431P", prof:"Ms. Isha", desig:"(Assistant Professor)"},
+//   {name:"Blockchain Technology", code:"CIE-403P", prof:"Mr. Vedprakash Sharma", desig:"(Assistant Professor)"},
+//   {name:"Reinforcement Learning and Deep Learning", code:"ML-409P", prof:"Ms. Arti", desig:"(Assistant Professor)"},
+//   {name:"Pattern Recognition and Computer Vision", code:"ML-411P", prof:"Mr. Jogendra Kumar", desig:"(Assistant Professor)"},
+//   {name:"Machine Learning", code:"CIE-421P", prof:"Mr. Jogendra Kumar", desig:"(Assistant Professor)"},
+// ];
 const $ = id => document.getElementById(id);
 SUBJECTS.forEach((s,i)=>$("subject").add(new Option(`${s.name} (${s.code})`, i)));
 $("subject").add(new Option("Other (custom subject / professor)", "other"));
